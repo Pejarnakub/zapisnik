@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moje úkoly</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="pencil-sound" src="pencil.mp3" preload="auto"></audio>
+  <div class="container">
+    <h1>Moje poznámky / úkoly</h1>
+    
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="Zadej nový úkol..." required>
+      <button type="submit">Přidat</button>
+    </form>
+    
+    <ul id="todo-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

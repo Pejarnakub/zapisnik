@@ -1,0 +1,94 @@
+body {
+  font-family: 'Caveat', cursive;
+  background: #fefcea;
+  margin: 0;
+  padding: 40px;
+  color: #3e2f1e;
+  font-size: 1.4rem;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: repeating-linear-gradient(
+    white,
+    white 30px,
+    #dfe4ea 31px
+  );
+  border-left: 6px solid #e74c3c; /* imitace červeného okraje */
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  padding: 40px 30px;
+  border-radius: 8px;
+  position: relative;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  font-size: 1.2rem;
+  font-family: inherit;
+  background: transparent;
+  border: none;
+  border-bottom: 2px dashed #555;
+  outline: none;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #4a69bd;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  border-radius: 4px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+
+li {
+  margin-bottom: 15px;
+  padding: 10px 5px;
+  border-bottom: 1px dashed #999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+li.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+  text-decoration: line-through;
+  color: #777;
+  transform: scale(0.98) rotate(-0.5deg);
+}
+
+li button {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: #e74c3c;
+}
+
+li button:first-child {
+  color: #2ecc71;
+  margin-right: 10px;
+}
